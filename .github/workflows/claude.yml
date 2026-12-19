@@ -23,6 +23,7 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
+      id-token: write # OIDC token, exchanged for the Claude GitHub App token
       actions: read # lets Claude read CI results on PRs
     steps:
       - name: Checkout repository
